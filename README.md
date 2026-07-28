@@ -57,7 +57,7 @@ This repository additionally provides scripts for prediction and preprocessing:
     --out_csv Output CSV with predictions \
     --model_dir The checkpoint directory \
     --model_name Model name, e.g., hyenadna-medium-160k-seqlen-FTed \
-    --max_length Max_length of input, this should be consisitent with what was set when training, default: 500.
+    --max_length Max_length of input, this should be consistent with what was set when training, default: 500.
     ```
 
 
@@ -91,11 +91,11 @@ The tests require `datasets.zip` from the companion `eskip-data` repository.
 
 
 
-### Fine-tuning and gene-addaptation
-For users who would like to **fine-tune pretrained hyenaDNA on their own datasets** or **adapt the eSkip2-base (checkpoints.zip) to a specific gene of interest**, we provide a Google Colab notebook.  
+### Fine-tuning and gene-adaptation
+For users who would like to **fine-tune pretrained HyenaDNA on their own datasets** or **adapt the eSkip2-base (checkpoints.zip) to a specific gene of interest**, we provide a Google Colab notebook.  
 This notebook demonstrates how to:
 
-- Prepare input data for gene-addaptation
+- Prepare input data for gene-adaptation
 - Load pretrained weights from eSkip2-base (checkpoints.zip)
 - Run training with your custom dataset  
 
